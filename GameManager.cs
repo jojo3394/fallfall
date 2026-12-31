@@ -26,9 +26,9 @@ public class GameManager : MonoBehaviour
     [SerializeField] private float bonusMultiplier4 = 1.0f;
 
     [Header("Rank Settings")]
-    [SerializeField] private int rankS = 1800;
-    [SerializeField] private int rankA = 1400;
-    [SerializeField] private int rankB = 1000;
+    [SerializeField] private int rankS = 250;
+    [SerializeField] private int rankA = 190;
+    [SerializeField] private int rankB = 160;
 
     [SerializeField] ScoreManager scoreManager;
     [SerializeField] PlayerHealthManager PlayerHealthManager;
